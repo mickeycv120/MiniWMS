@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{549F8887-6FC2-470C-BE4F-20A510F2747E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniWMS.Infrastructure", "src\MiniWMS.Infrastructure\MiniWMS.Infrastructure.csproj", "{3B7D0DD8-4C78-4D6E-A86E-45CF585F6B3E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "apps", "apps", "{EBF4CBD2-BD4E-4ECC-A4FB-E201EEB61444}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "api", "api", "{10EE722D-BB43-4265-A5F0-4C85991D6EC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniWMS.API", "apps\api\MiniWMS.API\MiniWMS.API.csproj", "{A7008982-8246-47A6-870D-16ED42FB8412}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniWMS.Domain", "src\MiniWMS.Domain\MiniWMS.Domain.csproj", "{B7A36B8C-45D5-4796-8A80-3553DEF1E21E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniWMS.Application", "src\MiniWMS.Application\MiniWMS.Application.csproj", "{2000BE9E-1254-43ED-A72E-3EDF29A1926E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B7D0DD8-4C78-4D6E-A86E-45CF585F6B3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B7D0DD8-4C78-4D6E-A86E-45CF585F6B3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B7D0DD8-4C78-4D6E-A86E-45CF585F6B3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B7D0DD8-4C78-4D6E-A86E-45CF585F6B3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7008982-8246-47A6-870D-16ED42FB8412}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7008982-8246-47A6-870D-16ED42FB8412}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7008982-8246-47A6-870D-16ED42FB8412}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7008982-8246-47A6-870D-16ED42FB8412}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7A36B8C-45D5-4796-8A80-3553DEF1E21E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7A36B8C-45D5-4796-8A80-3553DEF1E21E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7A36B8C-45D5-4796-8A80-3553DEF1E21E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7A36B8C-45D5-4796-8A80-3553DEF1E21E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2000BE9E-1254-43ED-A72E-3EDF29A1926E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2000BE9E-1254-43ED-A72E-3EDF29A1926E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2000BE9E-1254-43ED-A72E-3EDF29A1926E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2000BE9E-1254-43ED-A72E-3EDF29A1926E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3B7D0DD8-4C78-4D6E-A86E-45CF585F6B3E} = {549F8887-6FC2-470C-BE4F-20A510F2747E}
+		{10EE722D-BB43-4265-A5F0-4C85991D6EC4} = {EBF4CBD2-BD4E-4ECC-A4FB-E201EEB61444}
+		{A7008982-8246-47A6-870D-16ED42FB8412} = {10EE722D-BB43-4265-A5F0-4C85991D6EC4}
+		{B7A36B8C-45D5-4796-8A80-3553DEF1E21E} = {549F8887-6FC2-470C-BE4F-20A510F2747E}
+		{2000BE9E-1254-43ED-A72E-3EDF29A1926E} = {549F8887-6FC2-470C-BE4F-20A510F2747E}
+	EndGlobalSection
+EndGlobal
