@@ -10,6 +10,13 @@ namespace MiniWMS.API.Controllers
     [Route("api/[controller]")]
     public class HealthController : ControllerBase
     {
-        
+        [HttpGet]
+        public IActionResult Get() => Ok(new
+        {
+            Status = "Healthy",
+            Timestamp = DateTime.UtcNow,
+            Version = "1.0.0",
+            Database = "Not connected yet"
+        });
     }
 }
